@@ -1,74 +1,195 @@
-
+/* Step 3 (HW1): body font family and font size */
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   font-size: 150%;
+  margin: 0;
+  color: #1e293b;
+  background-color: #f1f5f9;
 }
 
+/* Visible Skip to Main Content link at top-left */
+.skip-link {
+  display: block;
+  background-color: #0f172a;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 8px 24px;
+  text-decoration: none;
+}
 
+.skip-link:hover,
+.skip-link:focus {
+  background-color: #1e3a5f;
+  text-decoration: underline;
+}
+
+/* Step 4 (HW1): header background color */
 header {
-  background-color: #d8e6f3;
+  background-color: #dbeafe;
+  border-bottom: 1px solid #cbd5e1;
+  padding: 20px 24px 32px 24px;
+  text-align: center;
 }
 
-
+/* Step 4 (HW2): nav background color, inline-block, and ~80% width */
 nav {
-  background-color: #b8d0e8;
+  background-color: #1e3a5f;
   display: inline-block;
   width: 80%;
+  padding: 12px 24px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  text-align: left;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.12);
 }
 
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
 
+nav li {
+  white-space: nowrap;
+}
+
+nav a {
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: rgba(255, 255, 255, 0.16);
+  text-decoration: underline;
+}
+
+/* Step 5 (HW2): descendent selector for image inside nav (~10% width) */
 nav img {
   width: 10%;
+  border-radius: 4px;
+  vertical-align: middle;
 }
 
-
+/* Step 3 (HW2): existing li styling commented out */
+/*
 li {
   display: inline-block;
   width: 28%;
 }
+*/
 
+/* Hero photo below the top navigation bar */
+.hero-photo {
+  display: block;
+  width: 260px;
+  max-width: 85%;
+  height: auto;
+  margin: 24px auto 14px auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.16);
+}
 
+/* Step 9 (HW1): h1 text alignment, font family, and color */
+h1 {
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #0f172a;
+  font-size: 1.65rem;
+  margin: 12px 0 0 0;
+}
 
+/* Step 6 (HW1): main background color and font size */
+main {
+  background-color: #ffffff;
+  font-size: 0.8rem;
+  max-width: 1100px;
+  margin: 32px auto;
+  padding: 36px 48px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-sizing: border-box;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+}
+
+/* Step 10 (HW1): p line height */
+p {
+  line-height: 1.7;
+  margin: 0 0 18px 0;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+main a {
+  color: #1d4ed8;
+  font-weight: 500;
+}
+
+main a:hover {
+  color: #1e3a5f;
+}
+
+/* Step 6 & Step 8 (HW2): grid class (~40% two columns + alignment & row-gap) */
 .grid {
   display: grid;
   grid-template-columns: 40% 40%;
   justify-content: space-around;
   align-items: center;
-  row-gap: 1.5rem;
+  row-gap: 2rem;
+  padding: 12px 0;
 }
 
-
+/* Step 7 (HW2): only images inside .grid at 100% width (does not affect .flex) */
 .grid img {
   width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.12);
 }
 
-
+/* Step 9 (HW2): flex class with wrapping and justification */
 .flex {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-around;
-  gap: 1rem;
+  gap: 1.5rem;
+  padding: 12px 0;
 }
 
-
-main {
-  background-color: #f4f7fa;
-  font-size: 1rem;
+.flex img {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.12);
 }
 
-
-h1 {
-  text-align: center;
-  font-family: Georgia, 'Times New Roman', serif;
-  color: #102a43;
-}
-
-
-p {
-  line-height: 1.6;
-}
-
-
+/* Step 7 (HW1): footer background color */
 footer {
-  background-color: #d8e6f3;
+  background-color: #dbeafe;
+  border-top: 1px solid #cbd5e1;
+  padding: 24px 48px;
+  text-align: center;
+  color: #334155;
+}
+
+footer p {
+  font-size: 0.7rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+footer a {
+  color: #1e3a5f;
+  font-weight: 600;
 }
