@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f3;
+  color: #182822;
+  line-height: 1.65;
+}
+
+/* Skip to Main Content: off-screen until :focus */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 12px;
+  background-color: #143628;
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  left: 16px;
+}
+
+header {
+  background-color: #1b4332;
+  color: #ffffff;
+  padding: 20px 32px 34px;
+  text-align: center;
+}
+
+.tagline {
+  color: #d8f3dc;
+  margin: 8px 0 0;
+}
+
+/* Navigation styled with flex + multiple visual properties */
+nav {
+  background-color: #2d6a4f;
+  max-width: 960px;
+  margin: 0 auto 22px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 6px;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: #52b788;
+  color: #0b2016;
+  transform: translateY(-2px);
+}
+
+main {
+  max-width: 1060px;
+  margin: 32px auto;
+  padding: 32px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(24, 40, 34, 0.08);
+}
+
+h1, h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  margin-top: 0;
+}
+
+/* Box model on all images: border, padding, border-radius */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border: 3px solid #95d5b2;
+  padding: 6px;
+  border-radius: 14px;
+  background-color: #f8faf9;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Two-column CSS Grid on Home and Top Spots */
+.intro-grid,
+.grid-spots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(250px, 1fr));
+  gap: 28px;
+  align-items: center;
+}
+
+.spot-card {
+  background-color: #f9fbfa;
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid #dce6e0;
+}
+
+/* Flexbox gallery on Weekend Gallery */
+.flex-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+}
+
+.flex-gallery img {
+  width: 270px;
+  height: 195px;
+  object-fit: cover;
+}
+
+/* Hover transition on images */
+.intro-grid img:hover,
+.grid-spots img:hover,
+.flex-gallery img:hover {
+  transform: translateY(-4px) scale(1.02);
+  border-color: #2d6a4f;
+  box-shadow: 0 8px 20px rgba(24, 40, 34, 0.16);
+}
+
+/* nth-child selector giving every other image a different border-radius */
+.flex-gallery img:nth-child(even) {
+  border-radius: 36px 8px 36px 8px;
+}
+
+footer {
+  background-color: #1b4332;
+  color: #d8f3dc;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 720px) {
+  .intro-grid,
+  .grid-spots {
+    grid-template-columns: 1fr;
+  }
+}
